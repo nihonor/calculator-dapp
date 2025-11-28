@@ -4,6 +4,111 @@
  */
 import { GenericContractsDeclaration } from "~~/utils/scaffold-eth/contract";
 
-const deployedContracts = {} as const;
+const deployedContracts = {
+  1337: {
+    Calculator: {
+      address: "0x3b5C36AeAe1C01F57c38CfA1c5B01aAaD7Fe0318",
+      abi: [
+        {
+          inputs: [
+            {
+              internalType: "int256",
+              name: "a",
+              type: "int256",
+            },
+            {
+              internalType: "int256",
+              name: "b",
+              type: "int256",
+            },
+          ],
+          name: "add",
+          outputs: [
+            {
+              internalType: "int256",
+              name: "",
+              type: "int256",
+            },
+          ],
+          stateMutability: "pure",
+          type: "function",
+        },
+        {
+          inputs: [
+            {
+              internalType: "int256",
+              name: "a",
+              type: "int256",
+            },
+            {
+              internalType: "int256",
+              name: "b",
+              type: "int256",
+            },
+          ],
+          name: "divide",
+          outputs: [
+            {
+              internalType: "int256",
+              name: "",
+              type: "int256",
+            },
+          ],
+          stateMutability: "pure",
+          type: "function",
+        },
+        {
+          inputs: [
+            {
+              internalType: "int256",
+              name: "a",
+              type: "int256",
+            },
+            {
+              internalType: "int256",
+              name: "b",
+              type: "int256",
+            },
+          ],
+          name: "multiply",
+          outputs: [
+            {
+              internalType: "int256",
+              name: "",
+              type: "int256",
+            },
+          ],
+          stateMutability: "pure",
+          type: "function",
+        },
+        {
+          inputs: [
+            {
+              internalType: "int256",
+              name: "a",
+              type: "int256",
+            },
+            {
+              internalType: "int256",
+              name: "b",
+              type: "int256",
+            },
+          ],
+          name: "subtract",
+          outputs: [
+            {
+              internalType: "int256",
+              name: "",
+              type: "int256",
+            },
+          ],
+          stateMutability: "pure",
+          type: "function",
+        },
+      ],
+      inheritedFunctions: {},
+    },
+  },
+} as const;
 
 export default deployedContracts satisfies GenericContractsDeclaration;

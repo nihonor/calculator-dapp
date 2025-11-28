@@ -1,0 +1,36 @@
+{
+  "language": "Solidity",
+  "sources": {
+    "contracts/Calculator.sol": {
+      "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.0;\r\n\r\ncontract Calculator {\r\n    function add(int256 a, int256 b) public pure returns (int256) {\r\n        return a + b;\r\n    }\r\n\r\n    function subtract(int256 a, int256 b) public pure returns (int256) {\r\n        return a - b;\r\n    }\r\n\r\n    function multiply(int256 a, int256 b) public pure returns (int256) {\r\n        return a * b;\r\n    }\r\n\r\n    function divide(int256 a, int256 b) public pure returns (int256) {\r\n        require(b != 0, \"Cannot divide by zero\");\r\n        return a / b;\r\n    }\r\n} "
+    }
+  },
+  "settings": {
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "evmVersion": "paris",
+    "outputSelection": {
+      "*": {
+        "*": [
+          "abi",
+          "evm.bytecode",
+          "evm.deployedBytecode",
+          "evm.methodIdentifiers",
+          "metadata",
+          "devdoc",
+          "userdoc",
+          "storageLayout",
+          "evm.gasEstimates"
+        ],
+        "": [
+          "ast"
+        ]
+      }
+    },
+    "metadata": {
+      "useLiteralContent": true
+    }
+  }
+}
